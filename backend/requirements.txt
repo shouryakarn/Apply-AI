@@ -1,0 +1,41 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+google-genai>=1.0.0
+langgraph>=0.1.13
+langchain-core>=0.2.0
+pdfplumber>=0.11.1
+python-docx>=1.1.2
+reportlab>=4.2.0
+sqlalchemy>=2.0.30
+python-dotenv>=1.0.1
+pydantic>=2.7.1
+aiofiles>=23.2.1
+
+# ===================== REQUIREMENTS USAGE =====================
+# This file lists all the external libraries needed to run the ResumeAI project.
+# Installing these ensures the project works correctly without missing dependencies.
+
+# fastapi → builds backend APIs
+# uvicorn → runs the FastAPI server
+# python-multipart → handles file uploads (resume files)
+
+# google-genai → connects to Gemini AI (LLM)
+# langgraph → builds agent workflow (pipeline logic)
+# langchain-core → supports LLM-based operations
+
+# pdfplumber → extracts text from PDF resumes
+# python-docx → extracts text from DOCX resumes
+# reportlab → generates final resume PDF
+
+# sqlalchemy → handles database operations
+# python-dotenv → loads API keys from .env file
+
+# pydantic → validates API data (request/response schemas)
+# aiofiles → supports async file handling
+
+# =============================================================
+# In short:
+# These libraries power:
+# API + AI + File Processing + Database + PDF Generation
+# =============================================================
