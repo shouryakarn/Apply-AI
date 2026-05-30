@@ -2,9 +2,10 @@
 
 A full-stack agentic AI project that tailors your resume to any job description using a **5-node LangGraph pipeline** powered by **Google Gemini 1.5 Flash**.
 
+
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Backend Setup
 
